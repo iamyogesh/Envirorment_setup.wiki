@@ -1,6 +1,7 @@
 Welcome to the Envirorment_setup sublime configure remote.
 
 link --> https://packagecontrol.io/installation
+
 link-->  https://wbond.net/sublime_packages/sftp/usage
 
 
@@ -10,7 +11,7 @@ Download Package Control.sublime-package and copy it into the Installed Packages
 Restart Sublime Text
 
 
-sublime -> prefernces -> install packages --> sftp -->enter
+sublime -> prefernces -> install packages --> sftp --> enter
 it will install the sftp package
 
 
