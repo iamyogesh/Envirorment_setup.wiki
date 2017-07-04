@@ -1,4 +1,4 @@
-Welcome to the Envirorment_setup sublime configure remote.
+# Sublime remote configurations.
 
 link --> https://packagecontrol.io/installation
 
