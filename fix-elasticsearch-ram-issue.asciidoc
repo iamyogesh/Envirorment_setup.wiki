@@ -1,0 +1,5 @@
+/etc/elasticsearch/jvm.options
+
+-Xms512m -Xmx512m
+
+https://stackoverflow.com/questions/29447434/elasticsearch-memory-probles
