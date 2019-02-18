@@ -10,10 +10,12 @@ Browse up a folder and then into the Installed Packages/ folder
 Download Package Control.sublime-package and copy it into the Installed Packages/ directory
 Restart Sublime Text
 
-
+ctrl+shift+p
+Package contral Install package 
+give sftp
+or
 sublime -> prefernces -> install packages --> sftp --> enter
 it will install the sftp package
-
 
 File > SFTP/FTP-> Setup Server
 
